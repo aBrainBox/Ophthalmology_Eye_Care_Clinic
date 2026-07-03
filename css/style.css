@@ -19,8 +19,8 @@
     --timeline-line: rgba(15, 76, 129, 0.2);
     --scrollbar-track: #F1F1F1;
     --scrollbar-thumb: #C1C1C1;
-    --hero-gradient-1: rgba(232, 244, 250, 0.82);
-    --hero-gradient-2: rgba(255, 255, 255, 0.92);
+    --hero-gradient-1: rgba(232, 244, 250, 0.6);
+    --hero-gradient-2: rgba(255, 255, 255, 0.75);
     --hero-bg-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1920&q=80');
     --input-border: #CED4DA;
     --input-bg: #FFFFFF;
@@ -43,8 +43,8 @@
     --timeline-line: rgba(255, 255, 255, 0.2);
     --scrollbar-track: #111111;
     --scrollbar-thumb: #333333;
-    --hero-gradient-1: rgba(10, 25, 47, 0.78);
-    --hero-gradient-2: rgba(0, 0, 0, 0.92);
+    --hero-gradient-1: rgba(10, 25, 47, 0.55);
+    --hero-gradient-2: rgba(0, 0, 0, 0.8);
     --hero-bg-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1920&q=80');
     --input-border: #333333;
     --input-bg: #111111;
@@ -71,7 +71,22 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
+}
+
+h1 {
+    font-weight: 700 !important;
+}
+
+h2 {
+    font-weight: 600 !important;
+}
+
+h3, h4, h5, h6 {
+    font-weight: 500 !important;
+}
+
+p {
+    font-weight: 400 !important;
 }
 
 /* Centered H1 rule globally */
@@ -251,6 +266,10 @@ h1 {
     overflow: hidden;
 }
 
+.hero-section-sm {
+    min-height: 50vh !important;
+}
+
 .hero-bg-shapes {
     position: absolute;
     width: 100%;
@@ -313,7 +332,7 @@ h1 {
 
 .hero-title {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 800;
+    font-weight: 700 !important;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
     line-height: 1.1;
     margin-bottom: 24px;
@@ -376,6 +395,7 @@ section {
 .section-title {
     text-align: center;
     font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 600 !important;
     margin-bottom: 50px;
 }
 

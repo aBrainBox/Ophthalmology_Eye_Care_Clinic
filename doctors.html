@@ -163,8 +163,7 @@
     </div>
 
     <!-- HERO SECTION -->
-    <section class="hero-section text-center"
-        style="--hero-bg-image: url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1920&q=80');">
+    <section class="hero-section hero-section-sm text-center" style="--hero-bg-image: url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1920&q=80');">
         <div class="hero-bg-shapes">
             <div class="hero-shape shape-2"></div>
         </div>
@@ -228,66 +227,60 @@
     </section>
 
     <!-- SENIOR SPECIALISTS -->
-    <section class="senior-specialists-section" style="background: var(--bg-offset);">
+    <section class="senior-specialists-section" style="background: var(--bg-offset); padding: 80px 0;">
         <div class="container">
             <span class="section-tag d-block text-center">Expert Partners</span>
             <h2 class="section-title text-center text-color">Senior Specialists</h2>
 
-            <div class="masonry-grid" data-aos="fade-up">
+            <div class="row g-4 mt-2 justify-content-center" data-aos="fade-up">
 
                 <!-- Dr. Sarah Jenkins -->
-                <div class="doctor-profile-card">
-                    <img src="https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=600&q=80"
-                        onerror="handleImageError(this, 'doctor')" alt="Dr. Sarah Jenkins" class="doctor-profile-img"
-                        loading="lazy">
-                    <div class="doctor-profile-overlay">
-                        <span class="badge bg-secondary-color text-white mb-2" style="width: fit-content;">Retina
-                            Expert</span>
-                        <h4 class="mb-0 text-white">Dr. Sarah Jenkins, MD</h4>
-                        <p class="mb-0 text-white-50">14 Years Experience | Eng, Span</p>
-                        <div class="doctor-profile-details">
-                            <p class="text-white-50 small mb-2">Certifications: European Board of Ophthalmology, Macular
-                                Society Fellow.</p>
-                            <a href="dashboard.html" class="btn-primary-custom w-100 text-center"
-                                style="height: 44px; font-size: 0.85rem; border-radius: 22px;">Book Consultation</a>
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-panel p-0 h-100 overflow-hidden d-flex flex-column text-center">
+                        <img src="https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=600&q=80"
+                            onerror="handleImageError(this, 'doctor')" alt="Dr. Sarah Jenkins" class="w-100"
+                            style="height: 300px; object-fit: cover; object-position: top;" loading="lazy">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <span class="badge bg-secondary-color text-white mx-auto mb-2" style="width: fit-content;">Retina Expert</span>
+                            <h4 class="text-color mb-1">Dr. Sarah Jenkins, MD</h4>
+                            <p class="text-secondary-color fw-bold small mb-3">14 Years Experience | Eng, Span</p>
+                            <p class="text-muted small mb-4 flex-grow-1">Certifications: European Board of Ophthalmology, Macular Society Fellow.</p>
+                            <a href="dashboard.html" class="btn-primary-custom w-100 text-center mt-auto"
+                                style="height: 44px; line-height: 44px; font-size: 0.9rem; border-radius: 22px; padding: 0;">Book Consultation</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Dr. Fiona Calloway -->
-                <div class="doctor-profile-card">
-                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80"
-                        onerror="handleImageError(this, 'doctor')" alt="Dr. Fiona Calloway" class="doctor-profile-img"
-                        loading="lazy">
-                    <div class="doctor-profile-overlay">
-                        <span class="badge bg-secondary-color text-white mb-2" style="width: fit-content;">Oculoplastic
-                            Specialist</span>
-                        <h4 class="mb-0 text-white">Dr. Fiona Calloway, MD</h4>
-                        <p class="mb-0 text-white-50">12 Years Experience | Eng, Port</p>
-                        <div class="doctor-profile-details">
-                            <p class="text-white-50 small mb-2">Certifications: American Society of Ophthalmic Plastic
-                                Surgery.</p>
-                            <a href="dashboard.html" class="btn-primary-custom w-100 text-center"
-                                style="height: 44px; font-size: 0.85rem; border-radius: 22px;">Book Consultation</a>
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-panel p-0 h-100 overflow-hidden d-flex flex-column text-center">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80"
+                            onerror="handleImageError(this, 'doctor')" alt="Dr. Fiona Calloway" class="w-100"
+                            style="height: 300px; object-fit: cover; object-position: top;" loading="lazy">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <span class="badge bg-secondary-color text-white mx-auto mb-2" style="width: fit-content;">Oculoplastic Specialist</span>
+                            <h4 class="text-color mb-1">Dr. Fiona Calloway, MD</h4>
+                            <p class="text-secondary-color fw-bold small mb-3">12 Years Experience | Eng, Port</p>
+                            <p class="text-muted small mb-4 flex-grow-1">Certifications: American Society of Ophthalmic Plastic Surgery.</p>
+                            <a href="dashboard.html" class="btn-primary-custom w-100 text-center mt-auto"
+                                style="height: 44px; line-height: 44px; font-size: 0.9rem; border-radius: 22px; padding: 0;">Book Consultation</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Dr. Evelyn Reyes -->
-                <div class="doctor-profile-card">
-                    <img src="https://images.unsplash.com/photo-1591604021695-0c69b7c05981?auto=format&fit=crop&w=600&q=80"
-                        onerror="handleImageError(this, 'doctor')" alt="Dr. Evelyn Reyes" class="doctor-profile-img"
-                        loading="lazy">
-                    <div class="doctor-profile-overlay">
-                        <span class="badge bg-secondary-color text-white mb-2" style="width: fit-content;">Pediatric
-                            Care Specialist</span>
-                        <h4 class="mb-0 text-white">Dr. Evelyn Reyes, MD</h4>
-                        <p class="mb-0 text-white-50">8 Years Experience | Eng, Span</p>
-                        <div class="doctor-profile-details">
-                            <p class="text-white-50 small mb-2">Certifications: early-childhood amblyopia and vision
-                                therapies.</p>
-                            <a href="dashboard.html" class="btn-primary-custom w-100 text-center"
-                                style="height: 44px; font-size: 0.85rem; border-radius: 22px;">Book Consultation</a>
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-panel p-0 h-100 overflow-hidden d-flex flex-column text-center">
+                        <img src="https://images.unsplash.com/photo-1591604021695-0c69b7c05981?auto=format&fit=crop&w=600&q=80"
+                            onerror="handleImageError(this, 'doctor')" alt="Dr. Evelyn Reyes" class="w-100"
+                            style="height: 300px; object-fit: cover; object-position: top;" loading="lazy">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <span class="badge bg-secondary-color text-white mx-auto mb-2" style="width: fit-content;">Pediatric Care Specialist</span>
+                            <h4 class="text-color mb-1">Dr. Evelyn Reyes, MD</h4>
+                            <p class="text-secondary-color fw-bold small mb-3">8 Years Experience | Eng, Span</p>
+                            <p class="text-muted small mb-4 flex-grow-1">Certifications: Early-childhood amblyopia and vision therapies.</p>
+                            <a href="dashboard.html" class="btn-primary-custom w-100 text-center mt-auto"
+                                style="height: 44px; line-height: 44px; font-size: 0.9rem; border-radius: 22px; padding: 0;">Book Consultation</a>
                         </div>
                     </div>
                 </div>
