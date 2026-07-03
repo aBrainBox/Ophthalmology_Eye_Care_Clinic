@@ -720,7 +720,9 @@ textarea.form-control-custom {
 
 /* Dashboard Premium Layout */
 .dashboard-container {
-    min-height: 100vh;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
     display: flex;
     background-color: var(--bg-offset);
 }
@@ -729,6 +731,7 @@ textarea.form-control-custom {
     position: sticky;
     top: 0;
     height: 100vh;
+    height: 100dvh;
     width: 280px;
     background: var(--card-bg);
     backdrop-filter: blur(20px);
@@ -788,6 +791,9 @@ textarea.form-control-custom {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 99;
 }
 
 .dashboard-content-area {
@@ -918,6 +924,7 @@ textarea.form-control-custom {
         top: 0;
         bottom: 0;
         height: 100vh;
+        height: 100dvh;
     }
     .dashboard-sidebar.mobile-open {
         left: 0;
@@ -1153,8 +1160,8 @@ textarea.form-control-custom {
 }
 
 .offcanvas-body .nav-link-custom {
-    padding: 10px 0 !important;
-    border-radius: 0;
+    padding: 10px 15px !important;
+    border-radius: 8px;
     border-bottom: 1px solid rgba(15, 76, 129, 0.05);
 }
 
@@ -1163,13 +1170,15 @@ textarea.form-control-custom {
 }
 
 .offcanvas-body .nav-link-custom.active {
-    background-color: transparent !important;
+    background-color: var(--badge-bg) !important;
     color: var(--primary-color) !important;
     font-weight: 700;
+    border-bottom: none;
 }
 
 [data-theme="dark"] .offcanvas-body .nav-link-custom.active {
     color: var(--secondary-color) !important;
+    background-color: var(--badge-bg) !important;
 }
 
 [data-theme="dark"] .offcanvas-body .nav-link-custom {

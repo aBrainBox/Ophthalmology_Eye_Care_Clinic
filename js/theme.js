@@ -103,10 +103,28 @@ function initStickyNavbar() {
 function initMobileNav() {
     // Mobile Drawer navigation toggle for Dashboard sidebar
     const sidebarToggle = document.getElementById('sidebar-toggle');
+    const sidebarClose = document.getElementById('sidebar-close-btn');
     const sidebar = document.querySelector('.dashboard-sidebar');
+    
     if (sidebarToggle && sidebar) {
         sidebarToggle.addEventListener('click', () => {
             sidebar.classList.toggle('mobile-open');
+        });
+    }
+
+    if (sidebarClose && sidebar) {
+        sidebarClose.addEventListener('click', () => {
+            sidebar.classList.remove('mobile-open');
+        });
+    }
+
+    // Close sidebar on mobile when a navigation link is clicked
+    if (sidebar) {
+        const sidebarLinks = sidebar.querySelectorAll('a.sidebar-nav-item');
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                sidebar.classList.remove('mobile-open');
+            });
         });
     }
 
